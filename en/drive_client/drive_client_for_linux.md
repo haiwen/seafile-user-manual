@@ -97,6 +97,18 @@ You can run `fusermount -u /home/user/SeaDrive` to fix the problem.
 
 AppImages are standalone bundles, and do not need to be installed. However, some users may want their AppImages to be available like distribution provided applications. Please refer to <https://docs.appimage.org/user-guide/run-appimages.html#ref-desktop-integration> for desktop integration to display AppImage's application icons.
 
+### Open `seafile://` Links
+
+Starting with version 3.0.29, the SeaDrive GUI AppImage can optionally be registered as a handler for `seafile://` links. This is separate from desktop icon integration and requires `python3` on the host. Run the following command with the name of your downloaded GUI AppImage:
+
+```bash
+./SeaDrive-x86_64-3.0.29.AppImage --install-url-handler
+```
+
+This registers a handler for the current user, but does not change the system's default handler. If necessary, select the handler in your desktop environment's settings. The CLI AppImage does not support this option.
+
+SeaDrive and Seafile Client share the same managed handler entry. To switch it to the other client, run the same command with that client's GUI AppImage. If you move or rename the AppImage, run the command again using its new path.
+
 ### Auto Update
 
 You can check and update the client using AppImageUpdate. After running AppImageUpdate, select your local `SeaDrive-x86_64-x.y.z.AppImage` for the update. AppImageUpdate can be downloaded [here](https://github.com/AppImageCommunity/AppImageUpdate/releases/continuous).
