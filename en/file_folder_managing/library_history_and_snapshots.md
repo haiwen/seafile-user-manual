@@ -8,6 +8,6 @@ To view library history and snapshots:
 
 * In Seafile Web App, navigate into the root folder of a library. Click the "History" icon in the library navigation top bar. All the change record of the library will be displayed in a list.
 * Click the "view snapshot" link on any modification record. You'll see the library state at the point of time.
-* In the snapshot view, you can download or restore any file or folder. If you're the library's owner, you can restore the enitre library to this point of time.
+* In the snapshot view, you can download or restore any file or folder. If you're the library's owner, you can restore the entire library to this point of time.
 
 You can configure the retention period of library history: [setting history retention period](setting_library_history.md)
