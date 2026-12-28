@@ -16,7 +16,7 @@ To access the virtual drive, just open Windows file explorer. There is a "seadri
 
 Libraries are grouped into 4 categories in the virtual drive: My Libraries, Shared with me, Shared with groups and Shared with all.
 
-As you can see, the file status icons is more integrated into Windows file explorer. The icons are a bit different form version 1.0.
+As you can see, the file status icons are more integrated into Windows file explorer. The icons are a bit different from version 1.0.
 
 Files in the virtual drive are created as "placeholders" in the local file system. They may be in 3 states:
 
